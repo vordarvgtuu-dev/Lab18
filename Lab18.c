@@ -3,7 +3,7 @@
 #include <math.h>
 #include <time.h>
 #include <string.h>
-#include <windows.h>
+#include <locale.h>
 
 
 
@@ -139,7 +139,7 @@ void print_employee(Employee e) {
 int main(void) {
     SetConsoleCP(1251);
     SetConsoleOutputCP(1251);
-
+    setlocale(LC_ALL, "Russian");
 
     printf("ЗАДАНИЕ 1: Точки на плоскости\n");
     Point a, b;
